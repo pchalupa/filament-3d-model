@@ -22,7 +22,7 @@ const Scene = () => {
   const cameraManipulator = useCameraManipulator({
     orbitHomePosition: [0, 1, 3],
     // Changing this to [0, 0, 0] solves the problem
-    targetPosition: [0, 0, 0],
+    targetPosition: [0, 1, 0],
     orbitSpeed: [0.003, 0.003],
   });
 
